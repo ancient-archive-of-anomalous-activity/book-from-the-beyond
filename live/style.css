@@ -1,6 +1,6 @@
 /* For Smaller Screens (Default) */
 body {
-  background-color: #131313;
+  background-color: #252525;
   margin: 2% auto;
   text-align: left;
   width: 90%;
@@ -22,31 +22,24 @@ p {
 }
 
  ::-moz-selection { /* Code for Firefox */
-  color: #131313;
+  color: #252525;
   background: #aaaaaa;
 }
 
 ::selection {
-  color: #131313;
+  color: #252525;
   background: #aaaaaa;
-}
-
-img {
-  border: 3px solid #000000;
-  border-radius: 15px;
-  max-width: 60%;
-  height: auto;
 }
 
 /* unvisited link */
 a:link {
-  color: #bbbbbb;
+  color: #aaaaaa;
   text-decoration: none;
 }
 
 /* visited link */
 a:visited {
-  color: #868686;
+  color: #aaaaaa;
 }
 
 /* mouse over link */
@@ -62,10 +55,19 @@ a:active {
 }
 
 div {
-  background-color: #303030;
+  background-color: #404040;
+  border-radius: 30pt;
   width: 90%;
   padding: 2%;
   margin: 2% auto;
+}
+
+ul {
+  text-align: center;
+  list-style-position: inside;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
 }
 
 /* For Larger Screens */
